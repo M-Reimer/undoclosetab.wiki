@@ -8,4 +8,5 @@ To revive Undo Close Tab (and other Addons which rely on the sessions API), you 
 2. The preferences page should start with the "General" category already opened. If not, open it.
 3. Uncheck the checkbox "Restore previous session". It should be the first checkbox from top.
 4. Restart Firefox
-5. Undo Close Tab should be revived now. Feel free to go to your preferences again and recheck the checkbox you just disabled to get your session restored (for as long as it takes to get broken again).
+
+Undo Close Tab should be revived now. Feel free to go to your preferences again and recheck the checkbox you just disabled to get your newly created session restored on browser restart (for as long as it takes to get broken again).
