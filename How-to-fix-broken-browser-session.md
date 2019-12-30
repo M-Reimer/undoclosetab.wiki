@@ -2,7 +2,7 @@ It sometimes happens that Undo Close Tab just stops working completely. The reas
 
 To revive Undo Close Tab (and other Addons which rely on the sessions API), you can follow the following steps:
 
-**Warning in advance: This will reset your browser session. This means that Firefox starts up without any tab open. So be sure to backup all tabs you want to keep!**
+**Warning in advance: This will reset your browser session. This means that Firefox starts up without any tab open. So be sure to bookmark all tabs you want to keep!**
 
 1. Open the Firefox preferences. For example by just entering "about:preferences" into the URL bar
 2. The preferences page should start with the "General" category already opened. If not, open it.
