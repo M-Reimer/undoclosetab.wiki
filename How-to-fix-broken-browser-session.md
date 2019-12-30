@@ -1,6 +1,4 @@
-It sometimes happens that Undo Close Tab just stops working completely. In this case the button just does nothing.
-
-The reason for this is that there is a [bug in Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1509701) which can cause your browser session to become corrupted in a way which does not cause any problems with Firefox itself but breaks the [Firefox sessions API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/sessions).
+It sometimes happens that Undo Close Tab just stops working completely. The reason for this is that there is a [bug in Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1509701) which can cause your browser session to become corrupted in a way which does not cause any problems with Firefox itself but breaks the [Firefox sessions API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/sessions).
 
 To revive Undo Close Tab (and other Addons which rely on the sessions API), you can follow the following steps:
 
