@@ -1,4 +1,4 @@
-- [Why can't you swap the mouse buttons (I want to have the list of recently closed tabs on my left mouse button)](#why-can-t-you-swap-the-mouse-buttons-i-want-to-have-the-list-of-recently-closed-tabs-on-my-left-mouse-button)
+- [Why can't you swap the mouse buttons (I want to have the list of recently closed tabs on my left mouse button)](#why-cant-you-swap-the-mouse-buttons-i-want-to-have-the-list-of-recently-closed-tabs-on-my-left-mouse-button)
 
 
 # Why can't you swap the mouse buttons (I want to have the list of recently closed tabs on my left mouse button)
